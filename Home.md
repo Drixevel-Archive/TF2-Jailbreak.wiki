@@ -1,1 +1,0 @@
-I shall be adding the credits here for people/code on multiple websites that helped me a great deal with putting together this plugin. Stay tuned!
