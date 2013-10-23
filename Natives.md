@@ -2,19 +2,17 @@ Natives are offered for other plugins who wish to create sub modules for the plu
 
 ----
 Here's a quick example on how to check if someone's a Warden.<br />
-<code>
 <pre>if (TF2Jail_IsWarden(client))
 {
   //Do Something
 }</pre>
-</code>
 ----
 Another example on how to make someone a Warden.<br />
-<code>
-if (ThisIsACheck(client)) //Checking something...<br />
-{<br />
-  ::TF2Jail_WardenSet(client);<br />
-}<br />
-</code>
+<pre>
+if (ThisIsACheck(client)) //Checking something...
+{
+  ::TF2Jail_WardenSet(client);
+}
+</pre>
 ----
 Keep in mind that all natives require that you check if client is valid, etc.
