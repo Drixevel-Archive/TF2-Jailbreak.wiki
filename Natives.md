@@ -4,14 +4,14 @@ Natives are offered for other plugins who wish to create sub modules for the plu
 Here's a quick example on how to check if someone's a Warden.<br />
 <pre>if (TF2Jail_IsWarden(client))
 {
-  //Do Something
+	//Do Something
 }</pre>
 ----
 Another example on how to make someone a Warden.<br />
 <pre>
 if (ThisIsACheck(client)) //Checking something...
 {
-  ::TF2Jail_WardenSet(client);
+	TF2Jail_WardenSet(client);
 }
 </pre>
 ----
