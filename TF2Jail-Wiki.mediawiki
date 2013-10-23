@@ -1,7 +1,7 @@
 Information related to the TF2Jail plugin in full detail can be found here. If you have any questions, feel free to email me, visit my website or message me.
 
-[[Console Variables]]
-[[Public Commands]]
-[[Admin Commands]]
-[[Natives]]
+[[Console Variables]] ||
+[[Public Commands]] ||
+[[Admin Commands]] ||
+[[Natives]] ||
 [[Official Maps]]
