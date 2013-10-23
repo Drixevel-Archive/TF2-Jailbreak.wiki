@@ -3,10 +3,10 @@ Natives are offered for other plugins who wish to create sub modules for the plu
 ----
 Here's a quick example on how to check if someone's a Warden.<br />
 <code>
-if (TF2Jail_IsWarden(client))<br />
-{<br />
-  //Do Something<br />
-}<br />
+<pre>if (TF2Jail_IsWarden(client))
+{
+  //Do Something
+}</pre>
 </code>
 ----
 Another example on how to make someone a Warden.<br />
