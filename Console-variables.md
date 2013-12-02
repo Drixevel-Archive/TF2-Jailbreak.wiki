@@ -44,6 +44,8 @@
 * sm_tf2jail_freeday_limit - 3 - Max number of freedays for the lr: (1.0 - 16.0)
 * sm_tf2jail_1stdayfreeday - 1 - Status of the 1st day freeday: (1 = on, 0 = off)
 * sm_tf2jail_democharge - 1 - Allow demomen to charge: (1 = on, 0 = off)
+* sm_tf2jail_doublejump - 1 - Allow scouts to double jump: (1 = on, 0 = off)
+* sm_tf2jail_airblast - 1 - Allow pyros to airblast: (1 = on, 0 = off)
 * sm_tf2jail_color_warden - "125 150 250" - Warden color flags: (0 = off) (Disabled if Warden model enabled)
 * sm_tf2jail_color_rebel - "0 255 0" - Rebel color flags: (0 = off)
 * sm_tf2jail_color_freeday - "125 0 0" - Freeday color flags: (0 = off)
