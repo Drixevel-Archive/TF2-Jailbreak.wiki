@@ -13,5 +13,5 @@
 * sm_compatible - Checks the map to make sure it's compatible and prints out a report. (Admin & Console)
 * sm_givefreeday - Gives a Prisoner a freeday. (Admin & Console)
 * sm_removefreeday - Removes freeday status if client is a freeday. (Admin & Console)
-* sm_accept - Accept any changes the Warden requests. (Admin & Console)
+* sm_allow - Accept any changes the Warden requests. (Admin & Console)
 * sm_cancel - Cancels or reverts changes made by the Warden if accepted. (Admin & Console)
