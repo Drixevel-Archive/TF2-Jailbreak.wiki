@@ -1,6 +1,6 @@
 Natives are offered for other plugins who wish to create sub modules for the plugin. It allows you to manage the Warden, mark freekillers and rebels, grant freedays and more.
 
-Include This File... <pre>#include /<tf2jail/></pre>
+Be sure to include 'tf2jail' and download/add the include file to your includes directory.
 ----
 Here's a quick example on how to check if someone's a Warden.<br />
 <pre>if (TF2Jail_IsWarden(client))
