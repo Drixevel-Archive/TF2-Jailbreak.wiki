@@ -55,3 +55,5 @@
 * sm_tf2jail_warden_stabprotection - 1 - Give Wardens backstab protection: (2 = Always, 1 = Once, 0 = Disabled)
 * sm_tf2jail_point_servercommand - 1 - Kill 'point_servercommand' entities: (1 = Kill on Spawn, 0 = Disable)
 * sm_tf2jail_freeday_removeonlr - 1 - Remove Freedays on Last Request: (1 = enable, 0 = disable)
+* sm_tf2jail_freeday_removeonlastguard - 1 - Remove Freedays on Last Guard: (1 = enable, 0 = disable)
+* sm_tf2jail_pref_type - 0 - Preference Type: (0 = Disabled, 1 = Blue, 2 = Warden Only)
