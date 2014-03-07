@@ -15,3 +15,4 @@
 * sm_removefreeday - Removes freeday status if client is a freeday. (Admin & Console)
 * sm_allow - Accept any changes the Warden requests. (Admin & Console)
 * sm_cancel - Cancels or reverts changes made by the Warden if accepted. (Admin & Console)
+* sm_debugging - Gives server operators details on the current state of the plugin's data.
