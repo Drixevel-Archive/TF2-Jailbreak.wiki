@@ -14,3 +14,7 @@
 * sm_givelastrequest - Same as 'sm_givelr'.
 * sm_removelr - Allows Warden to remove last requests currently queued.
 * sm_removelastrequest - Same as 'sm_removelr'.
+* sm_currentlr - List the currently queued Last Requests.
+* sm_currentlastrequests - Same as 'sm_currentlr'.
+* sm_lrlist - List the current Last Requests registered via configurations.
+* sm_lastrequestlist - Same as 'sm_lrlist'.
