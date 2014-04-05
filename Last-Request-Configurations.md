@@ -4,7 +4,8 @@
 		"Handler"			"LR_HHHKillRound" -- Handler (Future Native Support).
 		"Queue_Announce"	"%M has chosen Horseless Headless Horsemann Kill Round next round." -- Messages given to all clients when this Last Request has been chosen.
 		"Activated"			"Horseless Headless Horsemann Kill round has been activated." -- Messages given to all clients when the Last Request has been activated/executed.
-		"ServerCommand"		"sm_behhh @all" -- Server Command to execute when Last Request is executed. (0.5 Delay)
+		"Execute_Cmd"		"sm_behhh @all" -- Server Command to execute when Last Request is executed. (0.5 Delay)
+		"Ending_Cmd"		"" -- Server Command to execute when Last Request has ended. (0.5 Delay)
 
 		"Parameters" -- Parameters section - Some of these options are optional, some are required.
 		{
