@@ -1,6 +1,7 @@
 	"X" -- ID Key - Try to keep this in order.
 	{
 		"Name"				"HHH Kill Round" -- Name of the Last Request.
+		"Description"		"Turns all players into Horseless Headless Horseman next round." -- Description of the Last Request.
 		"Handler"			"LR_HHHKillRound" -- Handler (Future Native Support).
 		"Queue_Announce"	"%M has chosen Horseless Headless Horsemann Kill Round next round." -- Messages given to all clients when this Last Request has been chosen.
 		"Activated"			"Horseless Headless Horsemann Kill round has been activated." -- Messages given to all clients when the Last Request has been activated/executed.
