@@ -19,6 +19,7 @@
 			"IsVIPOnly"			"0" -- Can only clients with VIP flags choose this Last Request? (1 = Yes, 0 = All)
 			"TimerStatus"		"0" -- Kill timer on start/execute? (1 = Yes, 0 = No)
 			"LockWarden"		"1" -- Lock Warden during Last Request round? (1 = Yes, 0 = No)
+			"EnableCriticals"	"1" -- Criticals enabled for teams based on ConVars? (1 = Yes, 0 = No)
 			"KillWeapons" -- Section to manage weapons during Last Request round.
 			{
 				"Red"			"0" -- Strip Red Weapons to Melee.
