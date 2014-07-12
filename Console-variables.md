@@ -1,4 +1,4 @@
-* tf2jail_version - 1 - Version Control
+* tf2jail_version - (changes) - Version Control
 * sm_tf2jail_enable - 1 - Status of the plugin: (1 = on, 0 = off)
 * sm_tf2jail_advertisement - 2 - Display plugin creator advertisement: (1 = on, 0 = off)
 * sm_tf2jail_set_variables - 1 - Set default cvars: (1 = on, 0 = off)
@@ -56,5 +56,12 @@
 * sm_tf2jail_point_servercommand - 1 - Kill 'point_servercommand' entities: (1 = Kill on Spawn, 0 = Disable)
 * sm_tf2jail_freeday_removeonlr - 1 - Remove Freedays on Last Request: (1 = enable, 0 = disable)
 * sm_tf2jail_freeday_removeonlastguard - 1 - Remove Freedays on Last Guard: (1 = enable, 0 = disable)
-* sm_tf2jail_pref_type - 0 - Preference Type: (0 = Disabled, 1 = Blue, 2 = Warden Only)
+* sm_tf2jail_preference_enable - 0 - Allow clients to choose their preferred teams/roles: (1 = on, 0 = off)
 * sm_tf2jail_warden_timer - 20 - Time in seconds after Warden is unset or lost to lock Warden: (0 = Disabled, NON-FLOAT VALUE)
+* sm_tf2jail_warden_flags - 0 - Lock Warden to a command access flag: (1 = enable, 0 = disable) (Command Access: TF2Jail_WardenOverride)
+* sm_tf2jail_preference_blue - 0 - Enable the preference for Blue if preferences are enabled: (1 = on, 0 = off)
+* sm_tf2jail_preference_warden - 0 - Enable the preference for Blue if preferences are enabled: (1 = on, 0 = off)
+* sm_tf2jail_console_prints_status - 1 - Enable console messages and information: (1 = on, 0 = off)
+* sm_tf2jail_buildings_manage - 1 - Allow Engineers to build on the following teams: (0 = None, 1 = Blue, 2 = Red, 3 = Both)
+* sm_tf2jail_preference_force - Force admin commands to set players to roles regardless of preference: (1 = Force, 0 = Respect)
+* sm_tf2jail_friendlyfire_button - Status for Friendly Fire button if exists: (1 = Locked, 0 = Unlocked)
