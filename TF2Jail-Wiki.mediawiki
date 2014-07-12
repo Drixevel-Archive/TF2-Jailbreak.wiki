@@ -2,6 +2,4 @@ Information related to the TF2Jail plugin in full detail can be found here. If y
 
 [[Console Variables]] ||
 [[Public Commands]] ||
-[[Admin Commands]] ||
-[[Natives]] ||
-[[Official Maps]]
+[[Admin Commands]]
