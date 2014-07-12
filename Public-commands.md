@@ -18,3 +18,5 @@
 * sm_currentlastrequests - Same as 'sm_currentlr'.
 * sm_lrlist - List the current Last Requests registered via configurations.
 * sm_lastrequestlist - Same as 'sm_lrlist'.
+* sm_cw - Displays the name of the current Warden.
+* sm_currentwarden - Same as 'sm_cw'.
