@@ -17,3 +17,10 @@ if (ThisIsACheck(client)) //Checking something...
 </pre>
 ----
 Keep in mind that all natives require that you check if client is valid, etc.
+----
+## Last Request Natives
+
+[Example Source](https://github.com/JackofDesigns/TF2-Jailbreak/blob/Stable/scripting/TF2Jail_LRExample.sp)
+
+Basically, hook into the forward and check what the handler is and if it's a valid handler, execute code for it.
+----
