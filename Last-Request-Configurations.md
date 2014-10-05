@@ -7,7 +7,8 @@
 		"Activated"			"Horseless Headless Horsemann Kill round has been activated." -- Messages given to all clients when the Last Request has been activated/executed.
 		"Execute_Cmd"		"sm_behhh @all" -- Server Command to execute when Last Request is executed. (0.5 Delay)
 		"Ending_Cmd"		"" -- Server Command to execute when Last Request has ended. (0.5 Delay)
-
+		"WeaponsConfig"		"default" -- Configuration file to use for weapon restrictions on Last Request start.
+		
 		"Parameters" -- Parameters section - Some of these options are optional, some are required.
 		{
 			"Disabled"			"0" -- Is Last Request Disabled? (1 = On, 0 = Off)
@@ -25,11 +26,13 @@
 				"Red"			"0" -- Strip Red Weapons to Melee.
 				"Blue"			"0" -- Strip Blue Weapons to Melee.
 				"Warden"		"0" -- Strip Warden Weapons to Melee.
+				"Melee"			"0" -- Strip All to no weapons.
 			}
 			"FriendlyFire" -- Section to enable Friendly Fire during Last Request round.
 			{
 				"Status"		"1" -- Enable Friendly Fire enable timer? (1 = Yes, 0 = No)
 				"Timer"			"10.0" -- Seconds after Last Request is executed to enable Friendly Fire? (1.0 = Minimum)
 			}
+			"UsesPerMap"	"3" -- The amount of users per-map for all players.
 		}
 	}
