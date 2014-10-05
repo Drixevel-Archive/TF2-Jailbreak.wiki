@@ -1,6 +1,8 @@
 * sm_rw - Removes current player from Warden. (Admin & Console)
 * sm_removewarden - Same as 'sm_rw'.
-* sm_pardon - Pardons all currently marked freekillers. (Admin & Console)
+* sm_pardon - Pardons an actively marked freekiller. (Admin & Console)
+* sm_unmark - Same as 'sm_pardon'.
+* sm_pardonall - Pardons all currently marked freekillers. (Admin & Console
 * sm_denylr - Clears all queued last requests and resets the system. (Admin & Console)
 * sm_denylastrequest - Same as 'sm_denylr'.
 * sm_opencells - Opens the cell doors. (Admin & Console)
@@ -19,3 +21,5 @@
 * sm_lockwarden - Same as 'sm_lw'.
 * sm_ulw - Unlocks Warden if it's locked so guards can take it. (Admin & Console)
 * sm_unlockwarden - Same as 'sm_ulw'.
+* sm_mark - Marked a player as a freekiller.
+* sm_markfreekiller - Same as 'sm_mark'.
