@@ -68,3 +68,8 @@
 * sm_tf2jail_weaponconfig - Jailbreak - Default configuration to use on round starts for weapon config. (ignored if plugin not installed)
 * sm_tf2jail_disable_killfeeds - 0 - Disable kill feeds status: (0 = None, 1 = Red, 2 = Blue, 3 = All)
 * sm_tf2jail_warden_death_crits - 1 - Disable critical hits on Warden death: (0 = Disabled, 1 = Enabled)
+* sm_tf2jail_roundtimer_status - 1 - Status of the round timer: (0 = Disabled, 1 = Enabled)
+* sm_tf2jail_roundtimer_time - 600 - Amount of time normally on the timer: (30.0 = minimum)
+* sm_tf2jail_roundtimer_time_freeday - 300 - Amount of time on 1st day freeday: (30.0 = minimum)
+* sm_tf2jail_roundtimer_center - 1 - Show center text for round timer: (0 = Disabled, 1 = Enabled)
+* sm_tf2jail_roundtimer_execute - sm_slay @red - Commands to execute to server on timer end: (Minimum 64 characters)
