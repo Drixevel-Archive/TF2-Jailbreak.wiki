@@ -17,6 +17,11 @@
 * sm_currentlr - List the currently queued Last Requests.
 * sm_currentlastrequests - Same as 'sm_currentlr'.
 * sm_lrlist - List the current Last Requests registered via configurations.
+* sm_lrlists - Same as 'sm_lrlist'.
+* sm_lrs - Same as 'sm_lrlist'.
 * sm_lastrequestlist - Same as 'sm_lrlist'.
 * sm_cw - Displays the name of the current Warden.
 * sm_currentwarden - Same as 'sm_cw'.
+* sm_wm - Set your model while being Warden.
+* sm_wmodel - Same as 'sm_wm'.
+* sm_wardenmodel - Same as 'sm_wm'.
