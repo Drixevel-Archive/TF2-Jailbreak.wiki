@@ -76,3 +76,4 @@
 * sm_tf2jail_roundtimer_execute - sm_slay @red - Commands to execute to server on timer end: (Minimum 64 characters)
 * sm_tf2jail_warden_defaultmodel - Warden V2 - Default model by name to set Wardens to: (Minimum 64 characters)
 * sm_tf2jail_warden_models_menu - 1 - Status for the Warden models menu: (1 = Enabled, 0 = Disabled)
+* sm_tf2jail_random_warden_timer - 5 - Seconds after the round starts to choose a warden: (0 = instant, default: 5)
