@@ -12,7 +12,6 @@
 		"Parameters" -- Parameters section - Some of these options are optional, some are required.
 		{
 			"Disabled"			"0" -- Is Last Request Disabled? (1 = On, 0 = Off)
-			"IsSuicide"			"0" -- Does client Suicide when Chosen? (1 = Yes, 0 = No)
 			"IsFreedayType"		"0" -- (0 = N/A, 1 = Yourself, 2 = Other Clients, 3 = All)
 			"ActiveRound"		"0" -- Active LR as soon as it's chosen or next round? (0 = Next Round, 1 = Current Round)
 			"OpenCells"			"1" -- Open Cells when Chosen. (If they're closed)
