@@ -18,7 +18,7 @@
 			"OpenCells"			"1" -- Open Cells when Chosen. (If they're closed)
 			"VoidFreekills"		"1" -- Void all Freekill Detections. (1 = Void, 0 = Normal)
 			"IsVIPOnly"			"0" -- Can only clients with VIP flags choose this Last Request? (1 = Yes, 0 = All)
-			"TimerStatus"		"0" -- Kill timer on start/execute? (1 = Yes, 0 = No)
+			"TimerStatus"		"1" -- Enable timer during start/execute? (1 = Yes, 0 = No)
 			"LockWarden"		"1" -- Lock Warden during Last Request round? (1 = Yes, 0 = No)
 			"EnableCriticals"	"1" -- Criticals enabled for teams based on ConVars? (1 = Yes, 0 = No)
 			"KillWeapons" -- Section to manage weapons during Last Request round.
